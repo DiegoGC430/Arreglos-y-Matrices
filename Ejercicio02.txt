@@ -1,0 +1,4 @@
+Entrada: 1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5 1.5
+Salida real:
+Suma: 15.0
+Promedio: 1.5

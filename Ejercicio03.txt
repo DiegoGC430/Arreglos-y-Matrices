@@ -1,0 +1,8 @@
+Entrada: 4 2 9 1 5 9 3 1 7 8 6 3 4 2 5
+Salida real:
+Mayor: 9
+Menor: 1
+Posicion mayor: 2
+Posicion menor: 3
+Posicion mayor: 5
+Posicion menor: 7

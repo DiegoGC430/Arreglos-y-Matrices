@@ -1,0 +1,1 @@
+Ejemplos de referencia asistidos por IA. Compilados y ejecutados con OpenJDK 21. Para probar: javac Ejercicio01.java y java Ejercicio01. Los TXT contienen entradas y salidas reales. No son capturas de NetBeans.
